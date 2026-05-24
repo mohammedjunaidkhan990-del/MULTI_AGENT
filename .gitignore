@@ -6,3 +6,5 @@ agent-frontend/dist/
 *.jar
 .metadata/
 .sonarlint/
+*/src/main/resources/application.yml
+*/src/main/resources/application.properties
