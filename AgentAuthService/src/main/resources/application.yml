@@ -1,0 +1,16 @@
+spring :
+  application :
+    name : AGENTAUTHSERVICE
+  mongodb:
+     uri : "mongodb://localhost:27017/agentuserdb"
+     auto-index-creation: true
+server : 
+  port : 8081
+eureka:
+  client:
+     service-url:
+        defaultZone: http://localhost:8761/eureka
+mongock:
+  enabled: true
+  migration-scan-package: com.agent.auth
+  transaction-enabled: false
